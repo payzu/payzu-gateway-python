@@ -16,7 +16,7 @@ Name | Type | Description | Notes
 **code** | **str** | Seu código para a assinatura. | [optional] 
 **charge_now** | **bool** | Cobra a primeira fatura na hora, com o cartão da assinatura. | [optional] 
 **metadata** | **Dict[str, str]** | Dados adicionais do seu sistema, como o código da filial. | [optional] 
-**payment_token** | **str** | PaymentToken efêmero de uso único emitido pelo tokenizador no navegador. Mutuamente exclusivo com card_token, saved_card_id, provider_card_token e card. | [optional] 
+**payment_token** | **str** | PaymentToken efêmero de uso único emitido pela tokenização na adquirente, no navegador. Mutuamente exclusivo com card_token, saved_card_id, provider_card_token e card. | [optional] 
 
 ## Example
 

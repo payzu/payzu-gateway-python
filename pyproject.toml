@@ -1,6 +1,6 @@
 [project]
 name = "payzu-gateway"
-version = "0.1.0"
+version = "0.1.1"
 description = "SDK oficial Python da API PayZu Gateway: faturas, assinaturas, planos, clientes, cartões, links de pagamento, contestações e webhooks."
 authors = [{ name = "PayZu", email = "suporte@payzu.com.br" }]
 license = "MIT"

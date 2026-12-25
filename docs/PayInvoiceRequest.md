@@ -15,7 +15,7 @@ Name | Type | Description | Notes
 **fraud_analysis** | [**FraudAnalysisInput**](FraudAnalysisInput.md) | Dados para a análise antifraude. | [optional] 
 **credit_card** | [**PayInvoiceRequestCreditCard**](PayInvoiceRequestCreditCard.md) | Cartão da tentativa. Depois de Success, envie authentication_id e authenticated_card_id juntos. Pague à vista em reais, sem card_token, saved_card_id, save_card ou three_d_secure. | [optional] 
 **pix** | [**PayInvoiceRequestPix**](PayInvoiceRequestPix.md) | Pix da tentativa. | [optional] 
-**payment_token** | **str** | PaymentToken efêmero de uso único emitido pelo tokenizador no navegador. Mutuamente exclusivo com card_token, saved_card_id, provider_card_token e card. | [optional] 
+**payment_token** | **str** | PaymentToken efêmero de uso único emitido pela tokenização na adquirente, no navegador. Mutuamente exclusivo com card_token, saved_card_id, provider_card_token e card. | [optional] 
 **provider_card_token** | **str** | CardToken permanente já salvo para este cliente. Mutuamente exclusivo com card_token, payment_token e saved_card_id. | [optional] 
 **cvv** | **str** | Código de segurança (CVV) opcional em cobranças com provider_card_token. | [optional] 
 

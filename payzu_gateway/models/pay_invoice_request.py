@@ -41,7 +41,7 @@ class PayInvoiceRequest(BaseModel):
     fraud_analysis: Optional[FraudAnalysisInput] = Field(default=None, description="Dados para a análise antifraude.")
     credit_card: Optional[PayInvoiceRequestCreditCard] = Field(default=None, description="Cartão da tentativa. Depois de Success, envie authentication_id e authenticated_card_id juntos. Pague à vista em reais, sem card_token, saved_card_id, save_card ou three_d_secure.")
     pix: Optional[PayInvoiceRequestPix] = Field(default=None, description="Pix da tentativa.")
-    payment_token: Optional[StrictStr] = Field(default=None, description="PaymentToken efêmero de uso único emitido pelo tokenizador no navegador. Mutuamente exclusivo com card_token, saved_card_id, provider_card_token e card.")
+    payment_token: Optional[StrictStr] = Field(default=None, description="PaymentToken efêmero de uso único emitido pela tokenização na adquirente, no navegador. Mutuamente exclusivo com card_token, saved_card_id, provider_card_token e card.")
     provider_card_token: Optional[StrictStr] = Field(default=None, description="CardToken permanente já salvo para este cliente. Mutuamente exclusivo com card_token, payment_token e saved_card_id.")
     cvv: Optional[StrictStr] = Field(default=None, description="Código de segurança (CVV) opcional em cobranças com provider_card_token.")
     __properties: ClassVar[List[str]] = ["method", "installments", "card_token", "saved_card_id", "save_card", "soft_descriptor", "three_d_secure", "fraud_analysis", "credit_card", "pix", "payment_token", "provider_card_token", "cvv"]

@@ -12,7 +12,7 @@ Name | Type | Description | Notes
 **fraud_analysis** | [**FraudAnalysisInput**](FraudAnalysisInput.md) | Dados para a análise antifraude. | [optional] 
 **credit_card** | [**CheckoutCreateSubscriptionRequestCreditCard**](CheckoutCreateSubscriptionRequestCreditCard.md) | Dados do cartão na adesão pelo checkout (card_token, three_d_secure e fraud_analysis). | [optional] 
 **customer** | [**CreateInvoiceRequestCustomer**](CreateInvoiceRequestCustomer.md) | Dados de quem assina. | 
-**payment_token** | **str** | PaymentToken efêmero de uso único emitido pelo tokenizador no navegador. Mutuamente exclusivo com card_token, saved_card_id, provider_card_token e card. | [optional] 
+**payment_token** | **str** | PaymentToken efêmero de uso único emitido pela tokenização na adquirente, no navegador. Mutuamente exclusivo com card_token, saved_card_id, provider_card_token e card. | [optional] 
 
 ## Example
 

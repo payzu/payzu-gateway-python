@@ -38,7 +38,7 @@ class PayInvoiceRequestCreditCard(BaseModel):
     fraud_analysis: Optional[FraudAnalysisInput] = None
     authentication_id: Optional[StrictStr] = Field(default=None, description="ID da sessão 3DS concluída para este pedido.")
     authenticated_card_id: Optional[StrictStr] = Field(default=None, description="ID do cartão salvo usado nessa autenticação.")
-    payment_token: Optional[StrictStr] = Field(default=None, description="PaymentToken efêmero de uso único emitido pelo tokenizador no navegador. Mutuamente exclusivo com card_token, saved_card_id, provider_card_token e card.")
+    payment_token: Optional[StrictStr] = Field(default=None, description="PaymentToken efêmero de uso único emitido pela tokenização na adquirente, no navegador. Mutuamente exclusivo com card_token, saved_card_id, provider_card_token e card.")
     provider_card_token: Optional[StrictStr] = Field(default=None, description="CardToken permanente já salvo para este cliente. Mutuamente exclusivo com card_token, payment_token e saved_card_id.")
     cvv: Optional[StrictStr] = Field(default=None, description="Código de segurança (CVV) opcional em cobranças com provider_card_token.")
     __properties: ClassVar[List[str]] = ["card_token", "saved_card_id", "save_card", "installments", "soft_descriptor", "three_d_secure", "fraud_analysis", "authentication_id", "authenticated_card_id", "payment_token", "provider_card_token", "cvv"]

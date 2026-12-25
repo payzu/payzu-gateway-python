@@ -38,7 +38,7 @@ class CheckoutCreateSubscriptionRequest(BaseModel):
     fraud_analysis: Optional[FraudAnalysisInput] = Field(default=None, description="Dados para a análise antifraude.")
     credit_card: Optional[CheckoutCreateSubscriptionRequestCreditCard] = Field(default=None, description="Dados do cartão na adesão pelo checkout (card_token, three_d_secure e fraud_analysis).")
     customer: CreateInvoiceRequestCustomer = Field(description="Dados de quem assina.")
-    payment_token: Optional[StrictStr] = Field(default=None, description="PaymentToken efêmero de uso único emitido pelo tokenizador no navegador. Mutuamente exclusivo com card_token, saved_card_id, provider_card_token e card.")
+    payment_token: Optional[StrictStr] = Field(default=None, description="PaymentToken efêmero de uso único emitido pela tokenização na adquirente, no navegador. Mutuamente exclusivo com card_token, saved_card_id, provider_card_token e card.")
     __properties: ClassVar[List[str]] = ["plan_id", "payment_method", "card_token", "three_d_secure", "fraud_analysis", "credit_card", "customer", "payment_token"]
 
     model_config = ConfigDict(

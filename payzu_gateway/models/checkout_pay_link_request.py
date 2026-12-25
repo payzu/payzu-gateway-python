@@ -38,7 +38,7 @@ class CheckoutPayLinkRequest(BaseModel):
     address: Optional[CustomerAddressRequest] = Field(default=None, description="Endereço do comprador, usado quando não enviado em customer.address.")
     three_d_secure: Optional[PayInvoiceRequestThreeDSecure] = Field(default=None, description="Dados recebidos em Success após o banco autenticar o comprador.")
     fraud_analysis: Optional[FraudAnalysisInput] = Field(default=None, description="Dados para a análise antifraude.")
-    payment_token: Optional[StrictStr] = Field(default=None, description="PaymentToken efêmero de uso único emitido pelo tokenizador no navegador. Mutuamente exclusivo com card_token, saved_card_id, provider_card_token e card.")
+    payment_token: Optional[StrictStr] = Field(default=None, description="PaymentToken efêmero de uso único emitido pela tokenização na adquirente, no navegador. Mutuamente exclusivo com card_token, saved_card_id, provider_card_token e card.")
     __properties: ClassVar[List[str]] = ["method", "installments", "card_token", "customer", "address", "three_d_secure", "fraud_analysis", "payment_token"]
 
     model_config = ConfigDict(

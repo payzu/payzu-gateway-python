@@ -7,10 +7,10 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **card_token** | **str** | Token do cartão, gerado com a chave de checkout ou pelo script de tokenização. | [optional] 
 **card** | [**SaveCustomerCardRequestCard**](SaveCustomerCardRequestCard.md) | Dados do cartão, no lugar de card_token. | [optional] 
-**provider_card_token** | **str** | CardToken permanente emitido pelo tokenizador no navegador. Mutuamente exclusivo com card_token e card. | [optional] 
+**provider_card_token** | **str** | CardToken permanente, emitido pela tokenização na adquirente na sessão criada com tokenize&#x3D;true. Mutuamente exclusivo com card_token e card. | [optional] 
 **last_digits** | **str** | Últimos 4 dígitos do cartão. Obrigatório ao salvar via provider_card_token. | [optional] 
-**bin** | **str** | 6 primeiros dígitos (BIN) retornados pelo tokenizador no navegador. | [optional] 
-**brand** | **str** | Bandeira do cartão (ex.: Visa, Master, Elo) informada pelo tokenizador no navegador. | [optional] 
+**bin** | **str** | 6 primeiros dígitos (BIN) retornados pela tokenização na adquirente. | [optional] 
+**brand** | **str** | Bandeira do cartão (ex.: Visa, Master, Elo) informada pela tokenização na adquirente. | [optional] 
 **expiration_month** | **int** | Mês de validade do cartão (1 a 12). Obrigatório ao salvar via provider_card_token. | [optional] 
 **expiration_year** | **int** | Ano de validade com 4 dígitos. Obrigatório ao salvar via provider_card_token. | [optional] 
 **holder_name** | **str** | Nome impresso no cartão. Obrigatório ao salvar via provider_card_token. | [optional] 

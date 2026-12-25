@@ -41,7 +41,7 @@ class CreateSubscriptionRequest(BaseModel):
     code: Optional[StrictStr] = Field(default=None, description="Seu código para a assinatura.")
     charge_now: Optional[StrictBool] = Field(default=None, description="Cobra a primeira fatura na hora, com o cartão da assinatura.")
     metadata: Optional[Dict[str, StrictStr]] = Field(default=None, description="Dados adicionais do seu sistema, como o código da filial.")
-    payment_token: Optional[StrictStr] = Field(default=None, description="PaymentToken efêmero de uso único emitido pelo tokenizador no navegador. Mutuamente exclusivo com card_token, saved_card_id, provider_card_token e card.")
+    payment_token: Optional[StrictStr] = Field(default=None, description="PaymentToken efêmero de uso único emitido pela tokenização na adquirente, no navegador. Mutuamente exclusivo com card_token, saved_card_id, provider_card_token e card.")
     __properties: ClassVar[List[str]] = ["plan_id", "customer_id", "payment_method", "card_id", "card_token", "three_d_secure", "fraud_analysis", "credit_card", "code", "charge_now", "metadata", "payment_token"]
 
     model_config = ConfigDict(

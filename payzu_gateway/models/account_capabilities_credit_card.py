@@ -34,7 +34,7 @@ class AccountCapabilitiesCreditCard(BaseModel):
     antifraud_required: StrictBool
     antifraud: InvoicePaymentSettingsCreditCardThreeDSecure
     three_d_secure: InvoicePaymentSettingsCreditCardThreeDSecure
-    silent_order_post: UpdateCustomerRequestNotifications = Field(description="Disponibilidade do tokenizador no navegador para a conta.")
+    silent_order_post: UpdateCustomerRequestNotifications = Field(description="Disponibilidade da tokenização na adquirente para a conta.")
     __properties: ClassVar[List[str]] = ["enabled", "access", "antifraud_required", "antifraud", "three_d_secure", "silent_order_post"]
 
     model_config = ConfigDict(

@@ -30,10 +30,10 @@ class SaveCustomerCardRequest(BaseModel):
     """ # noqa: E501
     card_token: Optional[StrictStr] = Field(default=None, description="Token do cartão, gerado com a chave de checkout ou pelo script de tokenização.")
     card: Optional[SaveCustomerCardRequestCard] = Field(default=None, description="Dados do cartão, no lugar de card_token.")
-    provider_card_token: Optional[StrictStr] = Field(default=None, description="CardToken permanente emitido pelo tokenizador no navegador. Mutuamente exclusivo com card_token e card.")
+    provider_card_token: Optional[StrictStr] = Field(default=None, description="CardToken permanente, emitido pela tokenização na adquirente na sessão criada com tokenize=true. Mutuamente exclusivo com card_token e card.")
     last_digits: Optional[StrictStr] = Field(default=None, description="Últimos 4 dígitos do cartão. Obrigatório ao salvar via provider_card_token.")
-    bin: Optional[StrictStr] = Field(default=None, description="6 primeiros dígitos (BIN) retornados pelo tokenizador no navegador.")
-    brand: Optional[StrictStr] = Field(default=None, description="Bandeira do cartão (ex.: Visa, Master, Elo) informada pelo tokenizador no navegador.")
+    bin: Optional[StrictStr] = Field(default=None, description="6 primeiros dígitos (BIN) retornados pela tokenização na adquirente.")
+    brand: Optional[StrictStr] = Field(default=None, description="Bandeira do cartão (ex.: Visa, Master, Elo) informada pela tokenização na adquirente.")
     expiration_month: Optional[StrictInt] = Field(default=None, description="Mês de validade do cartão (1 a 12). Obrigatório ao salvar via provider_card_token.")
     expiration_year: Optional[StrictInt] = Field(default=None, description="Ano de validade com 4 dígitos. Obrigatório ao salvar via provider_card_token.")
     holder_name: Optional[StrictStr] = Field(default=None, description="Nome impresso no cartão. Obrigatório ao salvar via provider_card_token.")

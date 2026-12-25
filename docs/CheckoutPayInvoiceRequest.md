@@ -13,7 +13,7 @@ Name | Type | Description | Notes
 **three_d_secure** | [**PayInvoiceRequestThreeDSecure**](PayInvoiceRequestThreeDSecure.md) | Dados recebidos em Success após o banco autenticar o comprador. | [optional] 
 **credit_card** | [**CheckoutPayInvoiceRequestCreditCard**](CheckoutPayInvoiceRequestCreditCard.md) | Dados do cartão usado na operação. | [optional] 
 **fraud_analysis** | [**FraudAnalysisInput**](FraudAnalysisInput.md) | Dados para a análise antifraude. | [optional] 
-**payment_token** | **str** | PaymentToken efêmero de uso único emitido pelo tokenizador no navegador. Mutuamente exclusivo com card_token, saved_card_id, provider_card_token e card. | [optional] 
+**payment_token** | **str** | PaymentToken efêmero de uso único emitido pela tokenização na adquirente, no navegador. Mutuamente exclusivo com card_token, saved_card_id, provider_card_token e card. | [optional] 
 
 ## Example
 

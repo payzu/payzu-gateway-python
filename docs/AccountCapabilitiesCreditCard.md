@@ -10,7 +10,7 @@ Name | Type | Description | Notes
 **antifraud_required** | **bool** |  | 
 **antifraud** | [**InvoicePaymentSettingsCreditCardThreeDSecure**](InvoicePaymentSettingsCreditCardThreeDSecure.md) |  | 
 **three_d_secure** | [**InvoicePaymentSettingsCreditCardThreeDSecure**](InvoicePaymentSettingsCreditCardThreeDSecure.md) |  | 
-**silent_order_post** | [**UpdateCustomerRequestNotifications**](UpdateCustomerRequestNotifications.md) | Disponibilidade do tokenizador no navegador para a conta. | 
+**silent_order_post** | [**UpdateCustomerRequestNotifications**](UpdateCustomerRequestNotifications.md) | Disponibilidade da tokenização na adquirente para a conta. | 
 
 ## Example
 
